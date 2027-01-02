@@ -1,3 +1,11 @@
+## 2027-01-02 群峰挺立，湖光映照
+
+倒映在谢泽里湖群中的勃朗峰山群，夏慕尼，上萨瓦省，法国 (© Roberto Moiola/Getty Images)
+
+![](https://cn.bing.com/th?id=OHR.BlancMassif_ZH-CN6091760978_UHD.jpg&rf=LaDigue_UHD.jpg&pid=hp&w=1920&h=1080&rs=1&c=4)
+
+[Download 1920 * 1080](https://cn.bing.com/th?id=OHR.BlancMassif_ZH-CN6091760978_UHD.jpg&rf=LaDigue_UHD.jpg&pid=hp&w=1920&h=1080&rs=1&c=4) | [Download 3840 * 2160](https://cn.bing.com/th?id=OHR.BlancMassif_ZH-CN6091760978_UHD.jpg&rf=LaDigue_UHD.jpg&pid=hp&w=3840&h=2160&rs=1&c=4)
+
 ## 2027-01-01 新年小憩
 
 在树上休息的狮子，塞伦盖蒂国家公园，坦桑尼亚 (© Photoservice/Getty Images Plus)
@@ -237,12 +245,4 @@
 ![](https://cn.bing.com/th?id=OHR.FicasBenghalensis_ZH-CN3012138144_UHD.jpg&rf=LaDigue_UHD.jpg&pid=hp&w=1920&h=1080&rs=1&c=4)
 
 [Download 1920 * 1080](https://cn.bing.com/th?id=OHR.FicasBenghalensis_ZH-CN3012138144_UHD.jpg&rf=LaDigue_UHD.jpg&pid=hp&w=1920&h=1080&rs=1&c=4) | [Download 3840 * 2160](https://cn.bing.com/th?id=OHR.FicasBenghalensis_ZH-CN3012138144_UHD.jpg&rf=LaDigue_UHD.jpg&pid=hp&w=3840&h=2160&rs=1&c=4)
-
-## 2026-12-01 帝企鹅的家园
-
-帝企鹅，毛德皇后地，南极洲 (© Stefan Christmann/Nature Picture Library)
-
-![](https://cn.bing.com/th?id=OHR.EmperorAntarctica_ZH-CN2597241765_UHD.jpg&rf=LaDigue_UHD.jpg&pid=hp&w=1920&h=1080&rs=1&c=4)
-
-[Download 1920 * 1080](https://cn.bing.com/th?id=OHR.EmperorAntarctica_ZH-CN2597241765_UHD.jpg&rf=LaDigue_UHD.jpg&pid=hp&w=1920&h=1080&rs=1&c=4) | [Download 3840 * 2160](https://cn.bing.com/th?id=OHR.EmperorAntarctica_ZH-CN2597241765_UHD.jpg&rf=LaDigue_UHD.jpg&pid=hp&w=3840&h=2160&rs=1&c=4)
 
